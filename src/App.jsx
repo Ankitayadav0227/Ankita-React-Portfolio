@@ -830,7 +830,7 @@ function App() {
               </h3>
 
               <p>
-                SITCOE, Yadrav · 2026 · 7.05 CGPA
+                SITCOE, Yadrav · 2026 · 7.26 CGPA
               </p>
 
               <div className="education-small">
